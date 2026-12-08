@@ -1,0 +1,19 @@
+# Build outputs
+dist/
+obj/
+
+# Compiled binaries and generated icons
+*.exe
+*.pdb
+*.ico
+
+# Runtime / portable data and logs
+data/
+portable.txt
+error.log
+
+# IDE / OS files
+.vs/
+*.user
+Thumbs.db
+.DS_Store
